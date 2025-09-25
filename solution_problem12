@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int total_students;
+    cin >> total_students;
+
+
+    int perGroup = total_students / 11;
+    
+    int remainder = total_students % 11;
+
+    cout << "In first group: " << perGroup << endl;
+    
+    cout << "In last group: " << remainder << endl;
+
+    return 0;
+}
